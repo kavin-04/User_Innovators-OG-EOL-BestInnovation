@@ -4,8 +4,6 @@ Welcome to the EOL (End-of-Life) System, a high-fidelity predictive analytics da
 CRITICAL SYSTEM CAUTIONS
 [!CAUTION] DEPLOYMENT LIMITATION: Our entire project exceeds 1 GB in total size due to extensive datasets and high-fidelity assets. Because we prioritize Free Tier platforms for this prototype, full cloud deployment is currently restricted.
 
-PRE-LOADING DELAY: When accessing live demos hosted on Render's Free Tier, please expect a 5–10 minute initialization period. Render "spins down" inactive free services, requiring a cold start to reboot the environment. Please wait for the system to initialize.
-
 Project Status Notice
 DEVELOPMENT STAGE: This project is currently in a functional prototype and testing phase.
 

@@ -1,13 +1,105 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cyber-amber: #FFB800;
+  --deep-void: #0A0A0F;
+  --accent-purple: #8A2BE2;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--deep-void);
+  color: white;
+  font-family: 'JetBrains Mono', monospace;
+  overflow-x: hidden;
+  /* Custom smooth scrolling */
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for a clean 3D look */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Typography Overrides */
+h1, h2, h3 {
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+}
+
+/* Cyber Amber Glow Effect */
+.text-glow-amber {
+  text-shadow: 0 0 20px rgba(255, 184, 0, 0.6),
+               0 0 40px rgba(255, 184, 0, 0.2);
+}
+
+/* Glassmorphism for UI Cards */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 184, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.glass-panel:hover {
+  border-color: var(--cyber-amber);
+  background: rgba(255, 184, 0, 0.05);
+}
+
+/* 3D Scene Container */
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Animation for the "System Online" pulse */
+@keyframes pulse-amber {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.animate-system-pulse {
+  animation: pulse-amber 2s infinite;
+}
+/* Add to your existing index.css */
+
+.text-glow-green {
+  text-shadow: 0 0 15px rgba(162, 255, 0, 0.7),
+               0 0 30px rgba(162, 255, 0, 0.3);
+}
+
+/* Custom font scaling for the huge background text */
+.text-huge {
+  font-size: clamp(8rem, 18vw, 22rem);
+  line-height: 0.8;
+}
+
+/* Ensure JetBrains Mono and Orbitron are imported */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=JetBrains+Mono:wght@300;800&display=swap');
+/* Ensure these classes are in your src/assets/index.css */
+
+.text-glow-green {
+  text-shadow: 0 0 15px rgba(162, 255, 0, 0.6),
+               0 0 30px rgba(162, 255, 0, 0.2);
+}
+
+.text-huge {
+  /* Dynamic font scaling based on viewport width */
+  font-size: clamp(8rem, 18vw, 22rem);
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+}
+
+/* Custom background for the whole app */
+body {
+  background-color: #050505; /* Deep rich black */
+  color: #ffffff;
 }
